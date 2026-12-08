@@ -723,6 +723,13 @@
         "place": "スコア p. 50",
         "interpretation": "",
         "memo": ""
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.118",
+        "interpretation": "新しい拍の速さを共有する。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -1177,6 +1184,13 @@
         "place": "スコア p. 3,12,13,17,18,19,40,48",
         "interpretation": "",
         "memo": ""
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.96 Cb、124 Vn II・Vc",
+        "interpretation": "木管は弦の発音と拍を合わせる。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -1304,6 +1318,13 @@
         "place": "スコア p. 4,13,18,19,20,29,40,48,49,57",
         "interpretation": "",
         "memo": ""
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.97 Cb、128 弦",
+        "interpretation": "奏法変更後の響きに合わせる。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -2222,6 +2243,13 @@
         "place": "第2楽章 スコアp.84 Vn・Va",
         "interpretation": "到達点を意識して増幅する。",
         "memo": "Šourek校訂版。演奏解釈は提案。"
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.109 弦（cresc. molto）",
+        "interpretation": "到達点まで段階的に増幅する。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -2293,6 +2321,13 @@
         "place": "第4楽章 スコア p. 151",
         "interpretation": "",
         "memo": ""
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.101 弦",
+        "interpretation": "直前との強弱差を明確にする。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -2430,7 +2465,15 @@
     "place": "スコア p. 237,238,239,260,261,264",
     "interpretation": "過度に誇張せず歌う",
     "memo": "",
-    "examples": []
+    "examples": [
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.96 Vc",
+        "interpretation": "舞曲の流れを保ちながら旋律を歌う。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
+      }
+    ]
   },
   {
     "id": "mx4bjl7zrvv1pxx9cei",
@@ -2641,6 +2684,13 @@
         "work": "交響曲第7番 ニ短調 Op.70",
         "place": "第2楽章 スコアp.70、72 Hr、76 Cl、78 Fl・Fg",
         "interpretation": "伴奏とのバランスを意識し旋律を明瞭にする。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.129 Hr・Cl、132 Trb（トランペット）",
+        "interpretation": "旋律の受け渡しを意識する。",
         "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
@@ -5691,6 +5741,13 @@
         "place": "スコア p. 54",
         "interpretation": "",
         "memo": ""
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.99 Ob・Cl、104 木管",
+        "interpretation": "二人の発音と音程を揃える。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -8728,6 +8785,13 @@
         "place": "第4楽章 スコア p. 122,155",
         "interpretation": "指定弦の音色を活かす",
         "memo": ""
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.118 Vn I",
+        "interpretation": "指定弦の音色を生かす。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -9527,6 +9591,13 @@
         "place": "第1楽章 スコアp.6–7、27、53–54 弦楽器",
         "interpretation": "力強さを音の支えで表現する。",
         "memo": "Šourek校訂版（添付PDF）。演奏解釈は提案。"
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.103 Va・Vc、112 Va・Vc・Cb、114 Cb",
+        "interpretation": "拍の推進力を保つ。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
   },
@@ -14356,6 +14427,49 @@
         "work": "交響曲第7番 ニ短調 Op.70",
         "place": "第2楽章 スコアp.65 Ob・Cl・Fg",
         "interpretation": "弱音でも息を途切れさせず音の接続を揃える。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
+      },
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.121 E Cl、126 Va",
+        "interpretation": "クラリネット二人の音の接続を揃える。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
+      }
+    ]
+  },
+  {
+    "id": "dvorak7-iii-1",
+    "term": "Vivace",
+    "reading": "ヴィヴァーチェ",
+    "kind": "速度",
+    "meaning": "活発に",
+    "lang": "イタリア語",
+    "memo": "",
+    "examples": [
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.96 冒頭",
+        "interpretation": "舞曲の拍の重心を共有する。",
+        "memo": "Šourek校訂版。演奏解釈は提案。"
+      }
+    ]
+  },
+  {
+    "id": "dvorak7-iii-2",
+    "term": "muta in Flauto piccolo",
+    "reading": "ムータ・イン・フラウト・ピッコロ",
+    "kind": "奏法",
+    "meaning": "ピッコロに持ち替えて",
+    "lang": "イタリア語",
+    "memo": "",
+    "examples": [
+      {
+        "composer": "ドヴォルザーク",
+        "work": "交響曲第7番 ニ短調 Op.70",
+        "place": "第3楽章 スコアp.113 Fl II",
+        "interpretation": "持ち替え後の発音と音程を準備する。",
         "memo": "Šourek校訂版。演奏解釈は提案。"
       }
     ]
